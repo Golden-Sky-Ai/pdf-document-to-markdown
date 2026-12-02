@@ -1,0 +1,429 @@
+[
+  {
+    "id": 1,
+    "name": "text PDF, two pages with page citations",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.95,
+    "peakRssMb": 168,
+    "rows": 1,
+    "successes": 1,
+    "statuses": {
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 2,
+    "name": "scanned PDF gets OCR",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.697,
+    "peakRssMb": 275,
+    "rows": 1,
+    "successes": 1,
+    "statuses": {
+      "success": 1
+    },
+    "units": 2,
+    "ocrPages": 1
+  },
+  {
+    "id": 3,
+    "name": "scanned PDF with OCR off is free (no_text)",
+    "pass": true,
+    "problems": [],
+    "exitCode": 1,
+    "seconds": 0.377,
+    "peakRssMb": 121,
+    "rows": 1,
+    "successes": 0,
+    "statuses": {
+      "no_text": 1
+    },
+    "units": 0,
+    "ocrPages": 0
+  },
+  {
+    "id": 4,
+    "name": "OCR page limit: 3 scanned pages, limit 2",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.628,
+    "peakRssMb": 284,
+    "rows": 1,
+    "successes": 1,
+    "statuses": {
+      "success": 1
+    },
+    "units": 2,
+    "ocrPages": 2
+  },
+  {
+    "id": 5,
+    "name": "image OCR (PNG)",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.389,
+    "peakRssMb": 181,
+    "rows": 1,
+    "successes": 1,
+    "statuses": {
+      "success": 1
+    },
+    "units": 2,
+    "ocrPages": 1
+  },
+  {
+    "id": 6,
+    "name": "image with OCR off is unsupported and free",
+    "pass": true,
+    "problems": [],
+    "exitCode": 1,
+    "seconds": 0.19,
+    "peakRssMb": 0,
+    "rows": 1,
+    "successes": 0,
+    "statuses": {
+      "unsupported_format": 1
+    },
+    "units": 0,
+    "ocrPages": 0
+  },
+  {
+    "id": 7,
+    "name": "blank image has no text, free",
+    "pass": true,
+    "problems": [],
+    "exitCode": 1,
+    "seconds": 0.323,
+    "peakRssMb": 178,
+    "rows": 1,
+    "successes": 0,
+    "statuses": {
+      "no_text": 1
+    },
+    "units": 0,
+    "ocrPages": 0
+  },
+  {
+    "id": 8,
+    "name": "Word with a table",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.205,
+    "peakRssMb": 0,
+    "rows": 1,
+    "successes": 1,
+    "statuses": {
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 9,
+    "name": "PowerPoint slides and speaker notes",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.197,
+    "peakRssMb": 0,
+    "rows": 1,
+    "successes": 1,
+    "statuses": {
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 10,
+    "name": "Excel sheets to Markdown tables",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.2,
+    "peakRssMb": 0,
+    "rows": 1,
+    "successes": 1,
+    "statuses": {
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 11,
+    "name": "EPUB chapters",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.202,
+    "peakRssMb": 0,
+    "rows": 1,
+    "successes": 1,
+    "statuses": {
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 12,
+    "name": "HTML, scripts removed, table kept",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.206,
+    "peakRssMb": 0,
+    "rows": 1,
+    "successes": 1,
+    "statuses": {
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 13,
+    "name": "plain text and CSV",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.197,
+    "peakRssMb": 0,
+    "rows": 2,
+    "successes": 2,
+    "statuses": {
+      "success": 2
+    },
+    "units": 2,
+    "ocrPages": 0
+  },
+  {
+    "id": 14,
+    "name": "failures are free: corrupt PDF, legacy .doc, unknown bytes, empty file, fake zip",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.326,
+    "peakRssMb": 175,
+    "rows": 6,
+    "successes": 1,
+    "statuses": {
+      "unreadable": 2,
+      "unsupported_format": 2,
+      "no_text": 1,
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 15,
+    "name": "blank PDF page has no text, free",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.513,
+    "peakRssMb": 100,
+    "rows": 2,
+    "successes": 1,
+    "statuses": {
+      "no_text": 1,
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 16,
+    "name": "HTTP errors, bot check and block pages are reported, never charged",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.324,
+    "peakRssMb": 178,
+    "rows": 4,
+    "successes": 1,
+    "statuses": {
+      "http_error": 1,
+      "blocked": 2,
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 17,
+    "name": "redirects: public-to-allowed followed, redirect to a private address refused",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.332,
+    "peakRssMb": 170,
+    "rows": 2,
+    "successes": 1,
+    "statuses": {
+      "success": 1,
+      "refused": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 18,
+    "name": "SSRF and platform hosts refused",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.316,
+    "peakRssMb": 168,
+    "rows": 13,
+    "successes": 1,
+    "statuses": {
+      "refused": 11,
+      "error": 1,
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 19,
+    "name": "file over the size limit is free",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.314,
+    "peakRssMb": 0,
+    "rows": 2,
+    "successes": 1,
+    "statuses": {
+      "too_large": 1,
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 20,
+    "name": "slow server times out and is free",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 10.336,
+    "peakRssMb": 109,
+    "rows": 2,
+    "successes": 1,
+    "statuses": {
+      "timeout": 1,
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 21,
+    "name": "document cap: second and third skipped",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.477,
+    "peakRssMb": 97,
+    "rows": 3,
+    "successes": 1,
+    "statuses": {
+      "success": 1,
+      "skipped": 2
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 22,
+    "name": "includePages off drops the per-page array",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.335,
+    "peakRssMb": 163,
+    "rows": 1,
+    "successes": 1,
+    "statuses": {
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 23,
+    "name": "12-page PDF keeps every page number",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 0.354,
+    "peakRssMb": 166,
+    "rows": 1,
+    "successes": 1,
+    "statuses": {
+      "success": 1
+    },
+    "units": 1,
+    "ocrPages": 0
+  },
+  {
+    "id": 24,
+    "name": "nothing usable: the run must fail",
+    "pass": true,
+    "problems": [],
+    "exitCode": 1,
+    "seconds": 0.547,
+    "peakRssMb": 91,
+    "rows": 2,
+    "successes": 0,
+    "statuses": {
+      "http_error": 1,
+      "unreadable": 1
+    },
+    "units": 0,
+    "ocrPages": 0
+  },
+  {
+    "id": 25,
+    "name": "no input at all fails the run",
+    "pass": true,
+    "problems": [],
+    "exitCode": 1,
+    "seconds": 0.231,
+    "peakRssMb": 0,
+    "rows": 0,
+    "successes": 0,
+    "statuses": {},
+    "units": 0,
+    "ocrPages": 0
+  },
+  {
+    "id": 26,
+    "name": "real public PDFs: arXiv paper (2 MB), IRS form W-9, W3C dummy",
+    "pass": true,
+    "problems": [],
+    "exitCode": 0,
+    "seconds": 1.689,
+    "peakRssMb": 270,
+    "rows": 3,
+    "successes": 3,
+    "statuses": {
+      "success": 3
+    },
+    "units": 4,
+    "ocrPages": 1
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "apify-actor-start": {
+    "eventTitle": "Actor start",
+    "eventDescription": "Apify's default start event: a tiny fee per run (covers the first seconds of compute).",
+    "eventPriceUsd": 5e-05
+  },
+  "document": {
+    "eventTitle": "Document converted",
+    "eventDescription": "One file that returned text, charged only when the conversion succeeds. A file with scanned pages counts one extra document for every 5 OCR pages. Blocked sites, 404s, timeouts, unreadable, unsupported, empty and oversized files are free.",
+    "eventTieredPricingUsd": {
+      "FREE": {
+        "tieredEventPriceUsd": 0.003
+      },
+      "BRONZE": {
+        "tieredEventPriceUsd": 0.003
+      },
+      "SILVER": {
+        "tieredEventPriceUsd": 0.0026
+      },
+      "GOLD": {
+        "tieredEventPriceUsd": 0.0021
+      }
+    }
+  }
+}

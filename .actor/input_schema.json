@@ -1,0 +1,78 @@
+{
+  "title": "PDF & Document to Markdown",
+  "type": "object",
+  "schemaVersion": 1,
+  "description": "Give it links to files. You get one result per file: Markdown, page-by-page text and counts. Files that fail are reported and not charged.",
+  "properties": {
+    "urls": {
+      "title": "Document links",
+      "type": "array",
+      "description": "Public http(s) links to PDF, Word (.docx), PowerPoint (.pptx), Excel (.xlsx), EPUB, HTML, text, CSV or PNG/JPEG files. Google Drive and Dropbox share links to your own files work. Addresses on private networks, social networks, video platforms, search-result pages and AI chat apps are refused.",
+      "editor": "requestListSources",
+      "prefill": [
+        {
+          "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+        },
+        {
+          "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf"
+        }
+      ]
+    },
+    "ocr": {
+      "title": "Scanned pages (OCR)",
+      "type": "string",
+      "description": "Auto reads pages that have no text layer, and image files, with OCR (English). Off never runs OCR: scanned pages are skipped and a file with nothing else comes back as a free 'no_text' row.",
+      "editor": "select",
+      "enum": [
+        "auto",
+        "off"
+      ],
+      "enumTitles": [
+        "Auto: OCR only where a page has no text",
+        "Off"
+      ],
+      "default": "auto"
+    },
+    "maxOcrPages": {
+      "title": "Most OCR pages per file",
+      "type": "integer",
+      "description": "Limits OCR work (and cost) on long scans. Pages past the limit are skipped and the row says so.",
+      "default": 10,
+      "minimum": 0,
+      "maximum": 200
+    },
+    "includePages": {
+      "title": "Include text page by page",
+      "type": "boolean",
+      "description": "Adds a pages list (page number and text) to each result, for citations. PowerPoint slides, Excel sheets and EPUB chapters count as pages.",
+      "default": true
+    },
+    "maxDocuments": {
+      "title": "Most files per run",
+      "type": "integer",
+      "description": "Extra files are skipped and not charged.",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 1000
+    },
+    "maxFileMb": {
+      "title": "Largest file (MB)",
+      "type": "integer",
+      "description": "Bigger files are skipped and not charged.",
+      "default": 30,
+      "minimum": 1,
+      "maximum": 100
+    },
+    "timeoutSecs": {
+      "title": "Download timeout (seconds)",
+      "type": "integer",
+      "description": "How long to wait for one file to download.",
+      "default": 60,
+      "minimum": 10,
+      "maximum": 180
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

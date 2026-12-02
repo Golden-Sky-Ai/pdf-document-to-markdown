@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "PDF & Document to Markdown output",
+  "properties": {
+    "documents": {
+      "type": "string",
+      "title": "Documents (table)",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

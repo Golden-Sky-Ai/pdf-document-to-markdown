@@ -1,0 +1,108 @@
+{
+  "actorSpecification": 1,
+  "title": "Document results",
+  "views": {
+    "overview": {
+      "title": "Documents",
+      "transformation": {
+        "fields": [
+          "url",
+          "fileName",
+          "status",
+          "message",
+          "format",
+          "pageCount",
+          "wordCount",
+          "charCount",
+          "ocrPages",
+          "charged",
+          "units",
+          "httpStatus",
+          "finalUrl",
+          "processedAt",
+          "markdown",
+          "pages",
+          "truncated",
+          "notes"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "Link",
+            "format": "link"
+          },
+          "fileName": {
+            "label": "File",
+            "format": "text"
+          },
+          "status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "message": {
+            "label": "Message",
+            "format": "text"
+          },
+          "format": {
+            "label": "Type",
+            "format": "text"
+          },
+          "pageCount": {
+            "label": "Pages",
+            "format": "number"
+          },
+          "wordCount": {
+            "label": "Words",
+            "format": "number"
+          },
+          "charCount": {
+            "label": "Characters",
+            "format": "number"
+          },
+          "ocrPages": {
+            "label": "OCR pages",
+            "format": "number"
+          },
+          "charged": {
+            "label": "Charged",
+            "format": "boolean"
+          },
+          "units": {
+            "label": "Billed units",
+            "format": "number"
+          },
+          "httpStatus": {
+            "label": "HTTP",
+            "format": "number"
+          },
+          "finalUrl": {
+            "label": "Final link",
+            "format": "link"
+          },
+          "processedAt": {
+            "label": "Processed",
+            "format": "date"
+          },
+          "markdown": {
+            "label": "Markdown",
+            "format": "text"
+          },
+          "pages": {
+            "label": "Pages (text)",
+            "format": "object"
+          },
+          "truncated": {
+            "label": "Cut",
+            "format": "boolean"
+          },
+          "notes": {
+            "label": "Notes",
+            "format": "array"
+          }
+        }
+      }
+    }
+  }
+}

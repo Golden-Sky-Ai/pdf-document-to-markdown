@@ -1,0 +1,40 @@
+[
+ {
+  "urls": [
+   {
+    "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+   },
+   {
+    "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf"
+   }
+  ]
+ },
+ {
+  "urls": [
+   {
+    "url": "https://arxiv.org/pdf/1706.03762"
+   }
+  ],
+  "includePages": true
+ },
+ {
+  "urls": [
+   {
+    "url": "https://arxiv.org/pdf/1706.03762"
+   },
+   {
+    "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf"
+   },
+   {
+    "url": "https://www.irs.gov/pub/irs-pdf/f1040.pdf"
+   },
+   {
+    "url": "https://www.irs.gov/pub/irs-pdf/fw4.pdf"
+   },
+   {
+    "url": "https://www.irs.gov/pub/irs-pdf/f941.pdf"
+   }
+  ],
+  "includePages": false
+ }
+]

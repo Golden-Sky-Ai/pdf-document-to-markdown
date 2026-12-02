@@ -1,0 +1,25 @@
+{
+  "actorSpecification": 1,
+  "name": "pdf-document-to-markdown",
+  "title": "PDF & Document to Markdown: Text, Tables, OCR for RAG",
+  "version": "0.1",
+  "buildTag": "latest",
+  "description": "Turn PDF, Word, PowerPoint, Excel, EPUB and scanned files into clean Markdown with tables and page citations. OCR runs only on pages with no text. Failed files are free.",
+  "seoTitle": "PDF to Markdown & Text: Word, Excel, OCR API",
+  "seoDescription": "PDF, Word, PowerPoint, Excel, EPUB and scans to Markdown or text, with tables and page numbers. Auto OCR for scans. Pay only for files that return text.",
+  "categories": [
+    "AI",
+    "DEVELOPER_TOOLS",
+    "AGENTS"
+  ],
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "minMemoryMbytes": 512,
+  "maxMemoryMbytes": 2048,
+  "usesStandbyMode": false,
+  "changelog": "../CHANGELOG.md"
+}

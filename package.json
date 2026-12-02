@@ -1,0 +1,22 @@
+{
+  "name": "document-to-text",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "PDF, Word, PowerPoint, Excel and EPUB to Markdown and text. Scanned pages get OCR. Failed files are free.",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node src/main.js", "test": "node tests/run_tests.js" },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "apify": "^3.5.0",
+    "fast-xml-parser": "^4.5.0",
+    "jszip": "^3.10.1",
+    "mammoth": "^1.8.0",
+    "pdfjs-dist": "^4.10.38",
+    "tesseract.js": "^5.1.1",
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2",
+    "undici": "^6.21.0"
+  }
+}
