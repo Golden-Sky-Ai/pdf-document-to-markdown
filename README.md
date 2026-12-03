@@ -62,6 +62,12 @@ console.log(items);
 
 ---
 
+## Guides
+
+- [Convert PDF to Markdown for RAG](guides/convert-pdf-to-markdown-for-rag.md)
+
+---
+
 # PDF & Document to Markdown: Text, Tables, OCR for RAG
 
 **Turn PDF, Word, PowerPoint, Excel, EPUB, HTML and scanned files into clean Markdown, with tables and page citations.** Give it links, get one result per file. Scanned pages are read with OCR automatically, and only the pages that need it. **Failed files are free: you pay only for a file that returns text.**
