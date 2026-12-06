@@ -65,6 +65,7 @@ console.log(items);
 ## Guides
 
 - [Convert PDF to Markdown for RAG](guides/convert-pdf-to-markdown-for-rag.md)
+- [Extract Tables from PDF to Markdown](guides/extract-tables-from-pdf-to-markdown.md)
 
 ---
 
