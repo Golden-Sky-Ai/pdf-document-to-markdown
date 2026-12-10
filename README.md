@@ -66,6 +66,7 @@ console.log(items);
 
 - [Convert PDF to Markdown for RAG](guides/convert-pdf-to-markdown-for-rag.md)
 - [Extract Tables from PDF to Markdown](guides/extract-tables-from-pdf-to-markdown.md)
+- [OCR Scanned PDF to Text API](guides/ocr-scanned-pdf-to-text-api.md)
 
 ---
 
