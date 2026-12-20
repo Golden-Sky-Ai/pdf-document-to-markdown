@@ -67,6 +67,7 @@ console.log(items);
 - [Convert PDF to Markdown for RAG](guides/convert-pdf-to-markdown-for-rag.md)
 - [DOCX to Markdown API: Word, PowerPoint and Excel Through the Same Call as PDFs](guides/docx-to-markdown-api.md)
 - [Extract Tables from PDF to Markdown](guides/extract-tables-from-pdf-to-markdown.md)
+- [LangChain PDF Loader Alternative: Markdown With Page Numbers From a Hosted API](guides/langchain-pdf-loader-alternative.md)
 - [OCR Scanned PDF to Text API](guides/ocr-scanned-pdf-to-text-api.md)
 - [PDF to Markdown in Python](guides/pdf-to-markdown-python.md)
 
